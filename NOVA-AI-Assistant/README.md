@@ -21,7 +21,11 @@ A responsive, dark-themed personal AI chat application powered by Google's Gemin
 ### Windows
 
 1. Download and extract this repository.
-2. Open the project folder in Command Prompt or PowerShell.
+2. Open Command Prompt or PowerShell in the repository folder, then enter the app folder:
+
+   ```powershell
+   cd NOVA-AI-Assistant
+   ```
 3. Create a virtual environment:
 
    ```powershell
@@ -48,6 +52,7 @@ A responsive, dark-themed personal AI chat application powered by Google's Gemin
 ### macOS / Linux
 
 ```bash
+cd NOVA-AI-Assistant
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
